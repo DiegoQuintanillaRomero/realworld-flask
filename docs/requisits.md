@@ -5,12 +5,12 @@ Parella: Juan, Kilian
 Data: 09/12/2026
 ## 1. Perfils d'usuari
 ### Se inicia como modo visitante, sin cuenta, luego podemos ver la "global feed" donde nos muestran varias publicaciones de usuarios.
-un ejemplo podría ser este:
+###un ejemplo podría ser este:
 
-richardhendricks
-December 8th
-Middle-Out Compression: The Algorithm That Changed Everything
-A deep dive into the Weissman Score and why middle-out is the future) 
+#### richardhendricks
+#### December 8th
+#### Middle-Out Compression: The Algorithm That Changed Everything
+#### A deep dive into the Weissman Score and why middle-out is the future) 
 
 ### En el ejemplo podemos ver el nombre del usuario, la fecha de la publicación, el titulo de la publicacion y por ultimo una pequeña cabecera.
 
