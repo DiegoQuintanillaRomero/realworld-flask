@@ -1,4 +1,5 @@
-# Requisits funcionals de Conduit https://realworld.app.iso
+# Requisits funcionals de Conduit https://realworld.app.is/
+
 Autor/a: Diego Quintanilla
 Parella: Juan, Kilian 
 Data: 09/12/2026
